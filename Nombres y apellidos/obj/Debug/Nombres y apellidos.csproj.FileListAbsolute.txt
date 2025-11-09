@@ -1,0 +1,8 @@
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\bin\Debug\Nombres y apellidos.exe.config
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\bin\Debug\Nombres y apellidos.exe
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\bin\Debug\Nombres y apellidos.pdb
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\obj\Debug\Nombres y apellidos.csproj.AssemblyReference.cache
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\obj\Debug\Nombres y apellidos.csproj.CoreCompileInputs.cache
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\obj\Debug\Nombres y apellidos.exe
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\obj\Debug\Nombres y apellidos.pdb
+C:\Users\W10\Downloads\Práctica de laboratorio S12\Nombres y apellidos\obj\Debug\Nombres y apellidos.exe.config
